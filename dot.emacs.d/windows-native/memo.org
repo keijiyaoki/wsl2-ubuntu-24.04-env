@@ -1,0 +1,40 @@
+* fonts
+
+
+** Moralerspace
+
+https://github.com/yuru7/moralerspace 
+
+
+** Symbola-Emoji
+
+https://github.com/ChALkeR/Symbola-Emoji/blob/master/dist/Symbola-Emoji.ttf
+
+
+** Symbols Nerd Font Mono
+ 
+https://github.com/ryanoasis/nerd-fonts
+
+
+* Tools
+
+** rg
+
+https://github.com/BurntSushi/ripgrep
+
+
+** PortableGit
+
+https://git-scm.com/install/windows
+
+
+** hunspell
+
+https://github.com/iquiw/hunspell-binary
+https://extensions.libreoffice.org/en/extensions/show/english-dictionaries
+
+
+** cmigemo
+
+https://www.kaoriya.net/software/cmigemo/
+
